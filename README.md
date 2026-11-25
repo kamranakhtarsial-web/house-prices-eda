@@ -1,6 +1,6 @@
 # 🏡 House Price Prediction — Exploratory Data Analysis
 
-### *Data Science Lifecycle · Step 1: Data Analysis (`House_Price_Part_1`)*
+### *Data Science Lifecycle · Step 1: Data Analysis (`House_Price_Prediction`)*
 
 A structured exploratory data analysis (EDA) of residential property records in `house_prediction.csv`, designed to examine data completeness, variable types, temporal trends, distribution skewness, outliers, categorical cardinality, and relationships with the target variable `SalePrice`.
 
