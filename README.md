@@ -2,7 +2,19 @@
 
 ### *Data Science Lifecycle · Step 1: Data Analysis (`House_Price_Prediction`)*
 
-A structured exploratory data analysis (EDA) of residential property records in `house_prediction.csv`, designed to examine data completeness, variable types, temporal trends, distribution skewness, outliers, categorical cardinality, and relationships with the target variable `SalePrice`.
+A structured exploratory data analysis (EDA) of residential property records in `house_prediction.csv`, designed to examine data completeness, variable types, temporal trends, distribution skewness, outliers, categorical cardinality, and relationships with the target variable `SalePrice`—now paired with an interactive **Streamlit EDA Explorer (`app.py`)**.
+
+---
+
+## 🖥️ Visual Showcase — Streamlit EDA Dashboard (`app.py`)
+
+| Dataset Architecture & Missingness Impact | Temporal Trends, Discrete & `np.log` Transforms |
+| :---: | :---: |
+| <img src="docs/streamlit_missingness.png" width="440" alt="House EDA Missingness Dashboard" /> | <img src="docs/streamlit_numerical_log.png" width="440" alt="House EDA Temporal and Log Transform Charts" /> |
+
+| Neighborhood Prices & Top 15 Correlations |
+| :---: |
+| <img src="docs/streamlit_categorical_corr.png" width="540" alt="House EDA Categorical and Correlation Explorer" /> |
 
 ---
 
@@ -54,18 +66,34 @@ This notebook focuses on **Step 1 (Data Analysis)** within a broader data scienc
 
 ## 🧰 Tools & Libraries
 
-* **Core Environment:** Python, JupyterLab
+* **Core Environment:** Python, JupyterLab, **Streamlit**
 * **Data & Numerical Analysis:** `pandas`, `numpy`
-* **Data Visualization:** `matplotlib`, `seaborn`
+* **Data Visualization:** `altair`, `matplotlib`, `seaborn`
 * **Automated Profiling:** `ydata_profiling`
+
+---
+
+## 🚀 Quick Start — Run Streamlit Dashboard
+
+```bash
+git clone https://github.com/kamranakhtarsial-web/house-prices-eda.git
+cd house-prices-eda
+pip install -r requirements.txt
+streamlit run app.py
+```
 
 ---
 
 ## 📂 Repository Structure
 
 ```text
-house-price-eda/
+house-prices-eda/
+├── app.py                        # Interactive 4-tab Streamlit EDA Explorer
+├── .streamlit/config.toml        # Dark slate dashboard theme
 ├── house_prediction.csv          # Source dataset (1,460 rows x 81 columns)
 ├── House_Price_Prediction.ipynb  # Main JupyterLab notebook with EDA & plots
 ├── House_Prediction.html         # Exported ydata_profiling HTML report
+├── docs/                         # Real Streamlit dashboard screenshots
+├── requirements.txt              # Python dependencies
 └── README.md                     # Project documentation
+```
