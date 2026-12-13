@@ -2,6 +2,8 @@
 
 ### *Data Science Lifecycle · Step 1: Data Analysis (`House_Price_Prediction`)*
 
+> **Live Interactive App:** [`house-prices-eda-kamran.streamlit.app`](https://house-prices-eda-kamran.streamlit.app/) · **Kaggle Notebook (0.10836 CV / 0.12395 LB):** [House Prices: EDA & 5-Model Ensemble](https://www.kaggle.com/code/kamranakhtar646/house-prices-eda-5-model-ensemble-0-108-cv)
+
 A structured exploratory data analysis (EDA) of residential property records in `house_prediction.csv`, designed to examine data completeness, variable types, temporal trends, distribution skewness, outliers, categorical cardinality, and relationships with the target variable `SalePrice`—now paired with an interactive **Streamlit EDA Explorer (`app.py`)**.
 
 ---
